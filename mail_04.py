@@ -8,7 +8,6 @@ def send_mail(start_date, end_date, call_pdf, visit_pdf, call_csv_link=None, vis
     SENDER_EMAIL = "gomathisampath2309@gmail.com" 
     RECEIVER_EMAIL = ["gomathisampath2309@gmail.com",
     "maheshmoorthy@cmcvellore.ac.in",
-    "sangeetha.priya@cmcvellore.ac.in",
     "logeshwaran.a@cmcvellore.ac.in",
     "iorv.data@cmcvellore.ac.in",
     "iorv.coordinator@cmcvellore.ac.in",
